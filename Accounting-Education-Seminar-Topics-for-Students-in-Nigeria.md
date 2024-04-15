@@ -1,4 +1,4 @@
-Accounting Education final year seminar is an academic paper written by Accounting Education Students, which contains over 3,000 words in Microsoft Word.
+Accounting Education final year seminar[Accounting Education final year seminar](https://sparklyn.com.ng/accounting-education-project-and-seminar-material) is an academic paper written by Accounting Education Students, which contains over 3,000 words in Microsoft Word.
 # LIST OF [ACCOUNTING EDUCATION SEMINAR TOPICS](https://sparklyn.com.ng/accounting-education-project-and-seminar-material)
 1. The Relevance of Accounting Ethics in Accounting Education
 2. Federal Government Financial Allocation Planning and Its Control in an Educational Institution
